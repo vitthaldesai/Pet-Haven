@@ -1,0 +1,45 @@
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+
+# XAMPP / local server files
+xampp/
+htdocs/
+
+# Database backups / temporary files
+*.bak
+*.tmp
+*.sql.bak
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# Temporary PHP / editor files
+*.swp
+*.swo
+*.swn
+
+# PHP Composer dependencies
+/vendor/
+
+# Node dependencies
+/node_modules/
+
+# Build / cache files
+dist/
+build/
+.cache/
+
+# Local development files
+php_errorlog
+error_log
